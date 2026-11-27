@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate contribution activity graph
 
 on:
   schedule:
@@ -17,13 +17,19 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Generate contribution snake
-        uses: Platane/snk/svg-only@v3
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
         with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+          node-version: "20"
+
+      - name: Generate activity graph SVGs
+        run: node .github/scripts/generate-activity-graph.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
 
       - name: Publish SVG files to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

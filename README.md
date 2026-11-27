@@ -118,21 +118,11 @@ These cards summarise public GitHub activity. GitHub's own contribution calendar
 <div align="center">
   <a href="https://github.com/goravgumber">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=goravgumber&bg_color=0d1117&color=c9d1d9&line=58a6ff&point=58a6ff&area=true&hide_border=true" />
-      <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=goravgumber&bg_color=ffffff&color=24292f&line=3f7654&point=3f7654&area=true&hide_border=true" alt="Recent GitHub contribution activity graph" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/goravgumber/goravgumber/output/activity-graph-dark.svg" />
+      <img width="100%" src="https://raw.githubusercontent.com/goravgumber/goravgumber/output/activity-graph-light.svg" alt="Recent GitHub contribution activity graph" />
     </picture>
   </a>
 </div>
-
-### Contribution calendar
-
-This animation is generated daily from the GitHub contribution calendar by the workflow in `.github/workflows/snake.yml`.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/goravgumber/goravgumber/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/goravgumber/goravgumber/output/github-contribution-grid-snake.svg" />
-  <img alt="Animated view of Gorav's GitHub contribution calendar" src="https://raw.githubusercontent.com/goravgumber/goravgumber/output/github-contribution-grid-snake.svg" />
-</picture>
 
 ## A few things outside projects
 
